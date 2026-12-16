@@ -1,0 +1,109 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ERD" id="0">
+    <mxGraphModel dx="1451" dy="928" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="U" parent="1" style="swimlane;html=1;rounded=1;startSize=30;fontStyle=1;swimlaneFillColor=#F9FAFB;collapsible=0;" value="USERS" vertex="1">
+          <mxGeometry height="150" width="190" x="490" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Ua" parent="U" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=12;" value="&lt;div style=&quot;color:#C62828&quot;&gt;*user_id (PK)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;email (Unique)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;password_hash&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;phone&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;role (seeker/emp/admin)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;notification_pref&lt;/div&gt;" vertex="1">
+          <mxGeometry height="118" width="190" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="S" parent="1" style="swimlane;html=1;rounded=1;startSize=30;fontStyle=1;swimlaneFillColor=#F9FAFB;collapsible=0;" value="JOB_SEEKERS" vertex="1">
+          <mxGeometry height="140" width="190" x="85" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="Sa" parent="S" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=12;" value="&lt;div style=&quot;color:#C62828&quot;&gt;*seeker_id (PK, FK)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;full_name&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;headline&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;experience_years&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;education_level&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;cv_file_path&lt;/div&gt;" vertex="1">
+          <mxGeometry height="108" width="190" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="E" parent="1" style="swimlane;html=1;rounded=1;startSize=30;fontStyle=1;swimlaneFillColor=#F9FAFB;collapsible=0;" value="EMPLOYERS" vertex="1">
+          <mxGeometry height="125" width="190" x="870" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="Ea" parent="E" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=12;" value="&lt;div style=&quot;color:#C62828&quot;&gt;*employer_id (PK, FK)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;company_name&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;industry&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;website&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;location&lt;/div&gt;" vertex="1">
+          <mxGeometry height="93" width="190" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="N" parent="1" style="swimlane;html=1;rounded=1;startSize=30;fontStyle=1;swimlaneFillColor=#F9FAFB;collapsible=0;" value="NOTIFICATIONS" vertex="1">
+          <mxGeometry height="125" width="190" x="495" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="Na" parent="N" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=12;" value="&lt;div style=&quot;color:#C62828&quot;&gt;*notification_id (PK)&lt;/div&gt;&lt;div style=&quot;color:#0B6FA4&quot;&gt;user_id (FK)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;channel (email/sms)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;subject / message&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;is_read / sent_at&lt;/div&gt;" vertex="1">
+          <mxGeometry height="93" width="190" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="SS" parent="1" style="swimlane;html=1;rounded=1;startSize=30;fontStyle=1;swimlaneFillColor=#F9FAFB;collapsible=0;" value="SEEKER_SKILLS (Assoc.)" vertex="1">
+          <mxGeometry height="95" width="190" x="90" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="SSa" parent="SS" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=12;" value="&lt;div style=&quot;color:#C62828&quot;&gt;*seeker_id (PK, FK)&lt;/div&gt;&lt;div style=&quot;color:#C62828&quot;&gt;*skill_id (PK, FK)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;proficiency&lt;/div&gt;" vertex="1">
+          <mxGeometry height="63" width="190" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="K" parent="1" style="swimlane;html=1;rounded=1;startSize=30;fontStyle=1;swimlaneFillColor=#F9FAFB;collapsible=0;arcSize=16;" value="SKILLS" vertex="1">
+          <mxGeometry height="93" width="170" x="100" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="Ka" parent="K" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=12;" value="&lt;div style=&quot;color:#C62828&quot;&gt;*skill_id (PK)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;skill_name (Unique)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="48" width="160" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="A" parent="1" style="swimlane;html=1;rounded=1;startSize=30;fontStyle=1;swimlaneFillColor=#F9FAFB;collapsible=0;" value="APPLICATIONS (Assoc.)" vertex="1">
+          <mxGeometry height="140" width="190" x="528" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="Aa" parent="A" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=12;" value="&lt;div style=&quot;color:#C62828&quot;&gt;*application_id (PK)&lt;/div&gt;&lt;div style=&quot;color:#0B6FA4&quot;&gt;job_id (FK)&lt;/div&gt;&lt;div style=&quot;color:#0B6FA4&quot;&gt;seeker_id (FK)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;submission_type&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;match_score (%)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;status / applied_at&lt;/div&gt;" vertex="1">
+          <mxGeometry height="108" width="190" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="J" parent="1" style="swimlane;html=1;rounded=1;startSize=30;fontStyle=1;swimlaneFillColor=#F9FAFB;collapsible=0;" value="JOBS" vertex="1">
+          <mxGeometry height="140" width="190" x="870" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="Ja" parent="J" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=12;" value="&lt;div style=&quot;color:#C62828&quot;&gt;*job_id (PK)&lt;/div&gt;&lt;div style=&quot;color:#0B6FA4&quot;&gt;employer_id (FK)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;title / description&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;job_type / location&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;salary_min / salary_max&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;status / deadline&lt;/div&gt;" vertex="1">
+          <mxGeometry height="108" width="190" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="JS" parent="1" style="swimlane;html=1;rounded=1;startSize=30;fontStyle=1;swimlaneFillColor=#F9FAFB;collapsible=0;arcSize=14;" value="JOB_SKILLS (Assoc.)" vertex="1">
+          <mxGeometry height="95" width="190" x="90" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="JSa" parent="JS" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=12;" value="&lt;div style=&quot;color:#C62828&quot;&gt;*job_id (PK, FK)&lt;/div&gt;&lt;div style=&quot;color:#C62828&quot;&gt;*skill_id (PK, FK)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;is_mandatory&lt;/div&gt;" vertex="1">
+          <mxGeometry height="63" width="190" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="I" parent="1" style="swimlane;html=1;rounded=1;startSize=30;fontStyle=1;swimlaneFillColor=#F9FAFB;collapsible=0;" value="INTERVIEWS" vertex="1">
+          <mxGeometry height="125" width="190" x="528" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="Ia" parent="I" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=12;" value="&lt;div style=&quot;color:#C62828&quot;&gt;*interview_id (PK)&lt;/div&gt;&lt;div style=&quot;color:#0B6FA4&quot;&gt;application_id (FK)&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;scheduled_at&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;interview_mode&lt;/div&gt;&lt;div style=&quot;color:#1F2937&quot;&gt;status / notes&lt;/div&gt;" vertex="1">
+          <mxGeometry height="93" width="190" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" edge="1" parent="1" source="U" style="endArrow=none;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#E2E8F0;" target="S" value="has seeker profile">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" edge="1" parent="1" source="U" style="endArrow=none;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#E2E8F0;" target="E" value="has company profile">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" edge="1" parent="1" source="U" style="endArrow=none;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#E2E8F0;" target="N" value="receives">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" edge="1" parent="1" source="S" style="endArrow=none;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#E2E8F0;" target="SS" value="possesses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" edge="1" parent="1" source="S" style="endArrow=none;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#E2E8F0;" target="A" value="submits">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r6" edge="1" parent="1" source="E" style="endArrow=none;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#E2E8F0;" target="J" value="posts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r7" edge="1" parent="1" source="K" style="endArrow=none;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#E2E8F0;" target="SS" value="defined in">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r8" edge="1" parent="1" source="K" style="endArrow=none;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#E2E8F0;" target="JS" value="required in">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r9" edge="1" parent="1" source="A" style="endArrow=none;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#E2E8F0;" target="J" value="receives">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r10" edge="1" parent="1" source="A" style="endArrow=none;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#E2E8F0;" target="I" value="schedules">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r11" edge="1" parent="1" source="J" style="endArrow=none;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#E2E8F0;exitX=0.5;exitY=1;entryX=0.5;entryY=1;edgeStyle=orthogonalEdgeStyle;" target="JS" value="requires">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="965" y="870" />
+              <mxPoint x="353" y="870" />
+              <mxPoint x="353" y="875" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
